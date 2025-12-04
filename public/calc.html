@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>簡易計算機</title>
+</head>
+<body>
+  <h2>簡易計算機（四則演算）</h2>
+  <form action="/cal" method="post">
+    数値1：<input type="number" name="x"><br><br>
+    数値2：<input type="number" name="y"><br><br>
+    <label><input type="radio" name="op" value="+"> 足し算</label><br>
+    <label><input type="radio" name="op" value="-"> 引き算</label><br>
+    <label><input type="radio" name="op" value="*"> 掛け算</label><br>
+    <label><input type="radio" name="op" value="/"> 割り算</label><br><br>
+    <input type="submit" value="計算する">
+  </form>
+</body>
+</html>
